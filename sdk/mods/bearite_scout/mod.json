@@ -1,1 +1,18 @@
-
+{
+  "id": "bearite-scout",
+  "name": "Bearite Scout",
+  "version": "1.0",
+  "author": "me",
+  "description": "Writes game class, field and method names to the Log tab.",
+  "libs": [
+    "libs/arm64-v8a/libscout.so"
+  ],
+  "settings": [
+    {
+      "id": "enabled",
+      "type": "bool",
+      "name": "Scan on launch",
+      "default": true
+    }
+  ]
+}
